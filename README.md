@@ -34,15 +34,9 @@ Hecho en equipo junto a:
 - [@Menderin](https://github.com/Menderin)
 
 ## 🏗️ Arquitectura
-```mermaid
-flowchart LR
-  U[Usuario] --> W[Next.js]
-  W --> A[API GraphQL]
-  A --> DB[(PostgreSQL)]
-  A --> G[Google]
-  classDef n fill:#14477E,stroke:#2BC0E4,color:#fff
-  class A,DB,G,U,W n
-```
+<div align="center">
+<img src="https://mermaid.ink/img/Zmxvd2NoYXJ0IFRECiAgVVtVc3VhcmlvXSAtLT4gV1tOZXh0LmpzXQogIFcgLS0-IEFbQVBJIEdyYXBoUUxdCiAgQSAtLT4gREJbKFBvc3RncmVTUUwpXQogIEEgLS0-IEdbR29vZ2xlXQogIGNsYXNzRGVmIG4gZmlsbDojMTQ0NzdFLHN0cm9rZTojMkJDMEU0LGNvbG9yOiNmZmYKICBjbGFzcyBBLERCLEcsVSxXIG4=?type=png&bgColor=!white&width=900" alt="Diagrama de arquitectura de Zableke" width="100%"/>
+</div>
 
 > 🔒 El código es privado. Este repositorio solo muestra el proyecto: no contiene código fuente, credenciales ni datos personales.
 
