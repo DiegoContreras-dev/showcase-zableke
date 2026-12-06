@@ -31,8 +31,7 @@
 
 ## 🤝 Equipo y créditos
 Hecho en equipo junto a:
-- Menderin
-- Víctor Jopia Santander
+- [@Menderin](https://github.com/Menderin)
 
 ## 🏗️ Arquitectura
 ```mermaid
